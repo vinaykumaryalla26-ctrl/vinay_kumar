@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Vinay Kumar Yalla. Contact methods, form, email, phone, location.">
+    <meta name="keywords" content="Vinay Kumar Yalla, Contact, Form, Email, Phone">
+    <meta name="author" content="Vinay Kumar Yalla">
+    <title>Contact Me | Vinay Kumar Yalla</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================================================================
+         HEADER / NAVIGATION
+         ================================================================ -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">VINAY.DEV</a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-page="home">Home</a></li>
+                <li><a href="about.html" data-page="about">About</a></li>
+                <li><a href="skills.html" data-page="skills">Skills</a></li>
+                <li><a href="projects.html" data-page="projects">Projects</a></li>
+                <li><a href="experience.html" data-page="experience">Experience</a></li>
+                <li><a href="certifications.html" data-page="certifications">Certifications</a></li>
+                <li><a href="contact.html" data-page="contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- ================================================================
+         PERSONA BAR
+         ================================================================ -->
+    <div class="persona-bar">
+        <div class="container persona-container">
+            <span class="persona-label">Select Persona (Tailor Content)</span>
+            <div class="persona-grid" id="personaGrid">
+                <div class="persona-card active" data-persona="general">
+                    <span class="persona-icon">💻</span>
+                    <span class="persona-name">Software Dev</span>
+                </div>
+                <div class="persona-card" data-persona="servicenow">
+                    <span class="persona-icon">⚙️</span>
+                    <span class="persona-name">ServiceNow Dev</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================
+         PAGE HERO BANNER
+         ================================================================ -->
+    <section class="page-hero">
+        <div class="container page-hero-inner">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-sep">/</span>
+                <span>Contact</span>
+            </div>
+            <span class="page-hero-eyebrow">Connect</span>
+            <h1 class="page-hero-title">Get in Touch</h1>
+            <p class="page-hero-subtitle">Reach out for SDE/ITSM developer roles, project collaborations, or inquiries.</p>
+        </div>
+    </section>
+
+    <main class="page-content">
+        <!-- ================================================================
+             CONTACT SECTION
+             ================================================================ -->
+        <section id="contact" class="container" style="padding-top: 0;">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <!-- Email -->
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">Email Address</span>
+                            <div class="contact-value"><a href="mailto:vinaykumaryalla26@gmail.com">vinaykumaryalla26@gmail.com</a></div>
+                        </div>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">Phone Number</span>
+                            <div class="contact-value"><a href="tel:+917729943515">+91 7729943515</a></div>
+                        </div>
+                    </div>
+
+                    <!-- Location -->
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">Location</span>
+                            <div class="contact-value">Andhra Pradesh, India</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="contact-form glass-card" id="contactForm" action="#" method="POST">
+                    <div class="form-group">
+                        <input type="text" id="formName" class="form-input" placeholder=" " required>
+                        <label for="formName" class="form-label">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="formEmail" class="form-input" placeholder=" " required>
+                        <label for="formEmail" class="form-label">Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="formSubject" class="form-input" placeholder=" " required>
+                        <label for="formSubject" class="form-label">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="formMessage" class="form-input" placeholder=" " required></textarea>
+                        <label for="formMessage" class="form-label">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================================================================
+         FOOTER
+         ================================================================ -->
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">VINAY.DEV</div>
+            <p>&copy; 2026 Vinay Kumar Yalla. All rights reserved.</p>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Built with semantic HTML5, Vanilla CSS Design System, and Dynamic Javascript.</p>
+        </div>
+    </footer>
+
+    <!-- Toast System -->
+    <div class="toast" id="contactToast">
+        <span class="toast-icon">✓</span>
+        <span class="toast-message" id="toastMessage">Done!</span>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

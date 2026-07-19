@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Key Projects by Vinay Kumar Yalla. Check CaseFlow AI, EduGPT and Medical Inventory specifications.">
+    <meta name="keywords" content="Vinay Kumar Yalla, Projects, CaseFlow AI, EduGPT, ITSM, SQL database triggers">
+    <meta name="author" content="Vinay Kumar Yalla">
+    <title>Projects | Vinay Kumar Yalla</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ================================================================
+         HEADER / NAVIGATION
+         ================================================================ -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">VINAY.DEV</a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-page="home">Home</a></li>
+                <li><a href="about.html" data-page="about">About</a></li>
+                <li><a href="skills.html" data-page="skills">Skills</a></li>
+                <li><a href="projects.html" data-page="projects">Projects</a></li>
+                <li><a href="experience.html" data-page="experience">Experience</a></li>
+                <li><a href="certifications.html" data-page="certifications">Certifications</a></li>
+                <li><a href="contact.html" data-page="contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- ================================================================
+         PERSONA BAR
+         ================================================================ -->
+    <div class="persona-bar">
+        <div class="container persona-container">
+            <span class="persona-label">Select Persona (Tailor Content)</span>
+            <div class="persona-grid" id="personaGrid">
+                <div class="persona-card active" data-persona="general">
+                    <span class="persona-icon">💻</span>
+                    <span class="persona-name">Software Dev</span>
+                </div>
+                <div class="persona-card" data-persona="servicenow">
+                    <span class="persona-icon">⚙️</span>
+                    <span class="persona-name">ServiceNow Dev</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================
+         PAGE HERO BANNER
+         ================================================================ -->
+    <section class="page-hero">
+        <div class="container page-hero-inner">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-sep">/</span>
+                <span>Projects</span>
+            </div>
+            <span class="page-hero-eyebrow">Portfolio</span>
+            <h1 class="page-hero-title">Key Projects</h1>
+            <p class="page-hero-subtitle">Real-world applications, AI systems, and enterprise support architectures.</p>
+        </div>
+    </section>
+
+    <main class="page-content">
+        <!-- ================================================================
+             PROJECTS SECTION
+             ================================================================ -->
+        <section id="projects" class="container" style="padding-top: 0;">
+            <div class="projects-container">
+                <!-- Project 1: CaseFlow AI -->
+                <div class="project-item">
+                    <div class="project-visual">
+                        <div class="project-visual-preview">
+                            <div class="project-visual-code">
+                                <div class="project-visual-icon">
+                                    <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm0 4h8v2H6v-2zm0-8h12v2H6V5z"/></svg>
+                                </div>
+                            </div>
+                            <div class="photo-overlay"></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-header-meta">
+                            <span class="badge badge-indigo">Scoped Application</span>
+                            <span class="project-date">August 2025</span>
+                        </div>
+                        <h3 class="project-title">CaseFlow AI</h3>
+                        <p style="color: var(--accent-cyan); font-size: 0.95rem; font-weight: 600; margin-top: -0.5rem;" id="project1Subtitle">Intelligent Enterprise Support Portal</p>
+                        
+                        <div class="project-desc-wrapper">
+                            <p class="project-desc" id="project1Desc">
+                                Developed an enterprise customer support portal integrating React 19 with a ServiceNow Scoped App backend via secure REST APIs.
+                            </p>
+                            <ul class="project-desc-highlights" id="project1Highlights">
+                                <li>Implemented an AI-driven matching engine using a weighted scoring algorithm (Skill 40%, Workload 30%, Availability 20%, Cert 10%) for optimal agent allocation.</li>
+                                <li>Engineered role-based security controls and protected routes, securing four distinct dashboards (Customer, Agent, Supervisor, Admin) to prevent unauthorized access.</li>
+                                <li>Crafted an Intelligent Virtual Agent chatbot featuring Natural Language Understanding (NLU) for user intent extraction.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-tech">
+                            <span class="badge badge-cyan">ServiceNow Studio</span>
+                            <span class="badge badge-cyan">React 19</span>
+                            <span class="badge badge-cyan">REST APIs</span>
+                            <span class="badge badge-cyan">NLU Chatbot</span>
+                            <span class="badge badge-cyan">ACLs</span>
+                        </div>
+                        
+                        <div class="project-actions">
+                            <button class="btn btn-secondary btn-modal-trigger" data-project="caseflow">View Architecture Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: EduGPT -->
+                <div class="project-item">
+                    <div class="project-visual">
+                        <div class="project-visual-preview">
+                            <div class="project-visual-code">
+                                <div class="project-visual-icon" style="background: rgba(139, 92, 246, 0.08); border-color: rgba(139, 92, 246, 0.2);">
+                                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 16h-2v-2h2v2zm0-4h-2V7h2v7z"/></svg>
+                                </div>
+                            </div>
+                            <div class="photo-overlay"></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-header-meta">
+                            <span class="badge badge-indigo">AI / LLM System</span>
+                            <span class="project-date">October 2025</span>
+                        </div>
+                        <h3 class="project-title">EduGPT</h3>
+                        <p style="color: var(--accent-cyan); font-size: 0.95rem; font-weight: 600; margin-top: -0.5rem;" id="project3Subtitle">Personalized AI Tutor &amp; Study Assistant</p>
+                        
+                        <div class="project-desc-wrapper">
+                            <p class="project-desc" id="project3Desc">
+                                Designed and engineered an intelligent tutoring platform using RAG to index and parse textbooks for contextual learning.
+                            </p>
+                            <ul class="project-desc-highlights" id="project3Highlights">
+                                <li>Developed adaptive quiz-generation pipelines matching student comprehension levels dynamically.</li>
+                                <li>Integrated secure vector storage schemas supporting chunked textbook searches with sub-second retrieval times.</li>
+                                <li>Crafted a minimalist, premium chat UI featuring code syntax rendering and persistent session tracking.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-tech">
+                            <span class="badge badge-cyan">Python</span>
+                            <span class="badge badge-cyan">FastAPI</span>
+                            <span class="badge badge-cyan">LlamaIndex</span>
+                            <span class="badge badge-cyan">OpenAI API</span>
+                            <span class="badge badge-cyan">React</span>
+                        </div>
+                        
+                        <div class="project-actions">
+                            <button class="btn btn-secondary btn-modal-trigger" data-project="edugpt">View RAG Architecture Specs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Medical Inventory -->
+                <div class="project-item">
+                    <div class="project-visual">
+                        <div class="project-visual-preview">
+                            <div class="project-visual-code">
+                                <div class="project-visual-icon">
+                                    <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+                                </div>
+                            </div>
+                            <div class="photo-overlay"></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-header-meta">
+                            <span class="badge badge-indigo">Database &amp; Scripts</span>
+                            <span class="project-date">June 2025</span>
+                        </div>
+                        <h3 class="project-title">Medical Inventory Management</h3>
+                        <p style="color: var(--accent-cyan); font-size: 0.95rem; font-weight: 600; margin-top: -0.5rem;" id="project2Subtitle">SQL Stock &amp; Trigger Alerts System</p>
+                        
+                        <div class="project-desc-wrapper">
+                            <p class="project-desc" id="project2Desc">
+                                Designed database structures for managing stocks, supplier details, and automated expiration warnings.
+                            </p>
+                            <ul class="project-desc-highlights" id="project2Highlights">
+                                <li>Designed and structured a normalized relational database schema (3NF) to support transactional data integrity.</li>
+                                <li>Implemented automated alert triggers for items nearing expiration or below safety thresholds using optimized SQL queries.</li>
+                                <li>Created secure user privileges and roles to prevent unauthorized mutations.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-tech">
+                            <span class="badge badge-cyan">SQL (Oracle / MySQL)</span>
+                            <span class="badge badge-cyan">DBMS (3NF)</span>
+                            <span class="badge badge-cyan">Database Triggers</span>
+                            <span class="badge badge-cyan">Python Scripting</span>
+                        </div>
+                        
+                        <div class="project-actions">
+                            <button class="btn btn-secondary btn-modal-trigger" data-project="inventory">View Schema Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================================================================
+         FOOTER
+         ================================================================ -->
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">VINAY.DEV</div>
+            <p>&copy; 2026 Vinay Kumar Yalla. All rights reserved.</p>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">Built with semantic HTML5, Vanilla CSS Design System, and Dynamic Javascript.</p>
+        </div>
+    </footer>
+
+    <!-- ================================================================
+         MODAL SPECIFICATIONS
+         ================================================================ -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modalTitle">Project Architecture Details</h3>
+                <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Modal">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Content loads dynamically via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast System -->
+    <div class="toast" id="contactToast">
+        <span class="toast-icon">✓</span>
+        <span class="toast-message" id="toastMessage">Done!</span>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
